@@ -29,7 +29,9 @@ Website: https://ernster.dev/postal-gambit/
 > **Commercial licences available.** Postal Gambit is free and open source
 > under GPL-3.0. If those terms do not suit what you are building, such as a
 > closed-source product, a commercial licence can be bought from me
-> separately. It covers my own code; PySide6 keeps its own LGPL-3.0 licence.
+> separately. It covers my own code only. The chess rules come from
+> python-chess (GPL-3.0), which I cannot license to you: a closed-source
+> product would have to replace it. PySide6 keeps its own LGPL-3.0 licence.
 > See [commercial licensing](https://ernster.dev/commercial-licensing.html).
 
 ## Documentation
